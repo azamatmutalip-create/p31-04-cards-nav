@@ -15,7 +15,7 @@
 Ссылка на файл Figma команды (тот же файл):
 
 ```
-https://www.figma.com/design/zjxrEQXQz2w33hRnzOeD6u/02-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=0-1&t=qOKsd3KwLQ54Lmcu-1
+https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=28-2&t=9etiIJfJ0XOZqb52-1
 ```
 
 ## Где работаем
